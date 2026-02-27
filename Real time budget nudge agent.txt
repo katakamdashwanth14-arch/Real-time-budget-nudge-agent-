@@ -1,0 +1,63 @@
+Real time budget nudge agent
+Smart Budget Nudge Agent
+A real-time financial monitoring dashboard that helps users manage monthly budgets, enforce category-level spending limits, and receive instant alerts through a modern fintech interface.
+
+Overview
+Smart Budget Nudge Agent is an interactive budgeting system built using Python and Streamlit.
+It allows users to:
+* Set a monthly budget
+* Create multiple spending categories
+* Define custom limits per category
+* Add transactions dynamically
+* Receive real-time alerts when limits are exceeded
+Unlike static budgeting tools, this system actively monitors spending behavior and provides visual feedback instantly.
+
+Key Features
+Login System
+Personalized dashboard with session-based user login.
+Monthly Budget Tracking
+Tracks total spending against user-defined monthly budget.
+Category-Level Limits
+Each category (Food, Shopping, Travel, etc.) has its own spending cap.
+Real-Time Alerts
+* Category limit exceeded warnings
+* Overall monthly budget exceeded alerts
+Visual Analytics
+* Color-coded bar chart (Red = Overspent, Green = Safe)
+* Budget usage progress bar
+* Spending percentage metrics
+Smart Insights
+* Identifies highest spending category
+* Classifies financial health (Stable / Moderate / Critical)
+Reset Functionality
+Allows resetting transactions for a new month.
+
+Tech Stack
+* Python
+* Streamlit
+* Pandas
+* Matplotlib
+
+How It Works
+1. User logs in
+2. Sets monthly budget
+3. Defines category limits
+4. Adds transactions
+5. System continuously monitors spending
+6. Alerts are triggered when limits are crossed
+
+How To Run
+
+python3 -m venv .venv
+source .venv/bin/activate
+python3 -m pip install streamlit pandas matplotlib
+python3 -m streamlit run app.py
+
+Open in browser:
+http://localhost:8501
+
+Future Enhancements
+* AI-powered financial recommendations
+* Multi-user database integration
+* Cloud deployment
+* Predictive spending analytics
